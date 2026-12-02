@@ -217,6 +217,15 @@
         "uuid": "8421398999149924198",
         "created": "2026-12-02T05:39:18.946Z",
         "hook": "Pakjesavond is zaterdag. Wat zet jij je klanten in de schoen? 🎁"
+      },
+      {
+        "date": "2026-12-02",
+        "time": "12:00",
+        "type": "POST",
+        "id": 450494228,
+        "uuid": "-817154359341723920",
+        "created": "2026-12-02T05:39:36.678Z",
+        "hook": "Wil je in 2027 een (nieuwe) website? De prijzen lopen flink uiteen. Stel daarom "
       }
     ]
   },
