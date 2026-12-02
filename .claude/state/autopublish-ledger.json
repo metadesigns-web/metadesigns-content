@@ -207,6 +207,17 @@
         "created": "2026-11-19T05:39:27.474Z",
         "hook": "Ben je rond kerst en oud & nieuw een paar dagen dicht? Zorg dat je klanten het o"
       }
+    ],
+    "2026-12": [
+      {
+        "date": "2026-12-02",
+        "time": "10:00",
+        "type": "REEL",
+        "id": 450494076,
+        "uuid": "8421398999149924198",
+        "created": "2026-12-02T05:39:18.946Z",
+        "hook": "Pakjesavond is zaterdag. Wat zet jij je klanten in de schoen? 🎁"
+      }
     ]
   },
   "drafts": [
