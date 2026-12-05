@@ -262,6 +262,15 @@
         "uuid": "-119012568383862790",
         "created": "2026-12-04T05:38:28.289Z",
         "hook": "Een klant wil je bereiken. Maar dan moet hij zoeken naar een telefoonnummer, of "
+      },
+      {
+        "date": "2026-12-05",
+        "time": "10:00",
+        "type": "REEL",
+        "id": 455079148,
+        "uuid": "-1417934736390797073",
+        "created": "2026-12-05T05:38:56.783Z",
+        "hook": "Even eerlijk: mail jij klanten nog vanaf een @gmail.com-adres? 📧"
       }
     ]
   },
