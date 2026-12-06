@@ -289,6 +289,15 @@
         "uuid": "-7543600102881343122",
         "created": "2026-12-06T05:38:27.664Z",
         "hook": "Zondagtest: Google vandaag je eigen bedrijfsnaam. Wat zie je? 🔍"
+      },
+      {
+        "date": "2026-12-06",
+        "time": "12:00",
+        "type": "POST",
+        "id": 456078824,
+        "uuid": "-7206891899964996244",
+        "created": "2026-12-06T05:38:41.784Z",
+        "hook": "Ga je in 2027 een website starten? Dan begint het bij een goede domeinnaam. 🌐"
       }
     ]
   },
