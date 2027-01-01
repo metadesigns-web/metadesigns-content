@@ -389,6 +389,17 @@
         "created": "2026-12-11T05:38:47.891Z",
         "hook": "Veelgestelde vraag: hoe lang duurt het om een website te laten maken? ⏱️"
       }
+    ],
+    "2027-01": [
+      {
+        "date": "2027-01-01",
+        "time": "10:00",
+        "type": "REEL",
+        "id": 497294229,
+        "uuid": "-7772459614246254881",
+        "created": "2027-01-01T05:38:51.123Z",
+        "hook": "Het is 2027. Staat er nog 2026 op je website? 🗓️"
+      }
     ]
   },
   "drafts": [
